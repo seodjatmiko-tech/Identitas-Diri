@@ -1,0 +1,112 @@
+/* Reset dan dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #564ec8, #9a8ffb);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #fff;
+}
+
+.profile-container {
+  max-width: 500px;
+  width: 100%;
+}
+
+.profile-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 40px 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-10px);
+}
+
+.profile-photo {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 1.3rem;
+  color: #d1d1f0;
+  margin-bottom: 25px;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.intro {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 30px;
+  color: #e0e0ff;
+}
+
+.personal-info {
+  list-style: none;
+  margin-bottom: 30px;
+  text-align: left;
+  padding-left: 0;
+}
+
+.personal-info li {
+  font-size: 1rem;
+  margin-bottom: 12px;
+  padding-left: 10px;
+  position: relative;
+}
+
+.personal-info li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #a3a3ff;
+  font-weight: bold;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-links a {
+  background: #fff;
+  color: #4e54c8;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.social-links a:hover {
+  background-color: #4e54c8;
+  color: #fff;
+  box-shadow: 0 6px 20px rgba(78, 84, 200, 0.8);
+}
